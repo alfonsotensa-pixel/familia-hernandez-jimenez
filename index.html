@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="claro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archivo Genealógico e Histórico Integral — Familia Hernández Jiménez</title>
+  <meta name="description" content="Compilación genealógica, documental e histórica de la Familia Hernández Jiménez: siete generaciones (c. 1753 – siglo XXI), cinco ramas convergentes en León, Guanajuato, desde Los Altos de Jalisco, Guadalajara y el norte de Michoacán." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Cabecera Editorial Fija -->
+  <header class="top-nav" id="main-header">
+    <div class="container top-nav-inner">
+      <a href="#inicio" class="brand-mark" id="brand-home-link">
+        <span class="brand-overline">Memoria Documental Familiar · c. 1753–2026</span>
+        <span class="brand-title">Familia Hernández Jiménez</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Capítulos del archivo">
+        <a href="#arbol" class="nav-link" id="nav-arbol">Árbol G0–G7</a>
+        <a href="#biografias" class="nav-link" id="nav-biografias">Biografías (15)</a>
+        <a href="#hallazgos" class="nav-link" id="nav-hallazgos">Hallazgos 2026</a>
+        <a href="#mapa" class="nav-link" id="nav-mapa">Geografía</a>
+        <a href="#ramas" class="nav-link" id="nav-ramas">Las 5 Ramas</a>
+        <a href="#historia" class="nav-link" id="nav-historia">Historia y Cronología</a>
+        <a href="#censo" class="nav-link" id="nav-censo">Censo (257+)</a>
+        <a href="#archivos" class="nav-link" id="nav-archivos">Ruta Archivística</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle-btn" title="Cambiar modo de lectura">☾ Modo Nocturno</button>
+        <button type="button" class="btn-icon" id="print-btn" title="Imprimir o guardar en PDF">⎙ Imprimir</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Portada / Hero -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="editorial-kicker">Archivo Genealógico, Biográfico y Hemerográfico</p>
+            <h1 class="hero-heading">Raíces, caminos y semblanzas de la Familia Hernández Jiménez</h1>
+            <p class="hero-lead">
+              Obra de consulta familiar dedicada a compartir con cada generación la historia viva, el entorno cotidiano y el carácter documentado de nuestros antepasados. Cinco linajes nacidos en <strong>Los Altos de Jalisco</strong> (San Miguel el Alto, Jesús María y Arandas), <strong>Guadalajara</strong> y el <strong>norte de Michoacán</strong> (La Tepuza, Zamora y La Piedad) que confluyeron en <strong>León, Guanajuato</strong>.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#arbol" class="btn-primary" id="cta-explore-tree">Explorar Imagen Interactiva del Árbol Completo</a>
+              <a href="#biografias" class="btn-secondary" id="cta-biographies">Leer las 15 Biografías Documentadas</a>
+              <a href="#censo" class="btn-secondary" id="cta-search-census">Registros de los 257+ Integrantes</a>
+            </div>
+
+            <div class="perspective-bar">
+              <label for="perspective-select" class="perspective-label">Ajustar parentescos según quién lee:</label>
+              <div class="perspective-controls">
+                <select id="perspective-select" class="perspective-select">
+                  <option value="hermanos">Alfonso, Eduardo y Gerardo Hernández Jiménez (Generación 1)</option>
+                  <option value="hijos">Alfonso, Arturo, Alan, Patricio e Isabela (Generación 0 — Hijos/Sobrinos)</option>
+                  <option value="padres_pat">Alfonso Hernández Rizzo y hermanos (Generación 2 Paterna)</option>
+                  <option value="padres_mat">Clara Helena Jiménez Hernández y hermanos (Generación 2 Materna)</option>
+                </select>
+              </div>
+              <p id="perspective-hint" class="perspective-hint"></p>
+            </div>
+          </div>
+
+          <figure class="hero-plate" style="margin:0;">
+            <img src="assets/portada.jpg" alt="Grabado panorámico de la convergencia entre Los Altos de Jalisco, Guadalajara, las haciendas michoacanas y León, Guanajuato" />
+            <figcaption class="plate-caption">
+              Panorama alegórico de las cuatro geografías ancestrales: torres y agaves de Jalisco, arcadas hacendarias de La Tepuza y Ojo de Agua, y el puente y arco histórico de León de los Aldama.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Franja de Métricas del Censo -->
+        <div class="metrics-strip" aria-label="Resumen estadístico del archivo">
+          <div class="metric-item">
+            <div class="metric-value">15</div>
+            <div class="metric-label">Biografías Extensas</div>
+            <div class="metric-sub">Entorno, carácter y cronología</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">257</div>
+            <div class="metric-label">Integrantes Base Auditados</div>
+            <div class="metric-sub">+16 afines y pistas (273 fichas)</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">63 + 27</div>
+            <div class="metric-label">Núcleo Acreditado</div>
+            <div class="metric-sub">63 por actas/archivos · 27 memoria viva</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">100%</div>
+            <div class="metric-label">Registros y Entorno</div>
+            <div class="metric-sub">Contexto social en cada persona</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">7 Gen.</div>
+            <div class="metric-label">Cobertura Temporal</div>
+            <div class="metric-sub">De 1753 al siglo XXI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capítulo 1: Lámina Interactiva del Árbol Genealógico Completo -->
+    <section class="chapter-section" id="arbol">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">Capítulo I · Imagen Interactiva y Ascendencia Integral</span>
+          <h2 class="section-title">Gran Árbol Genealógico Visual Completo (1753 – Siglo XXI)</h2>
+          <p class="section-desc">
+            Explora visualmente todo el linaje en tres modalidades interactivas: el <strong>Árbol Monumental Ilustrado</strong> con las cinco ramas, matrimonios (⚭), fratrías y colaterales; la <strong>Rueda Genealógica de las 273 Personas</strong> (un nodo interactivo por cada integrante del archivo); o el <strong>Pedigrí Directo Limpio</strong>. Arrastra para recorrer, acerca con zoom o descarga la lámina en alta resolución.
+          </p>
+        </div>
+
+        <!-- Estudio Visual Interactivo del Árbol -->
+        <div class="visual-tree-studio" id="visual-tree-studio">
+          <div class="vtree-header-bar">
+            <div class="vtree-modes" role="tablist" aria-label="Modalidad visual del árbol">
+              <button type="button" class="vtree-mode-btn active" data-vtree-mode="monumental" id="vtree-mode-monumental">🌳 Árbol Monumental Completo (5 Ramas + Fratrías)</button>
+              <button type="button" class="vtree-mode-btn" data-vtree-mode="rueda" id="vtree-mode-rueda">❂ Rueda Integral (273 Personas)</button>
+              <button type="button" class="vtree-mode-btn" data-vtree-mode="directo" id="vtree-mode-directo">🌿 Pedigrí Directo (G7 → G0)</button>
+            </div>
+            <div class="vtree-btn-group">
+              <button type="button" class="vtree-tool-btn" id="vtree-download-png" title="Guardar imagen PNG en alta resolución para imprimir o compartir">⬇ Descargar Imagen PNG</button>
+              <button type="button" class="vtree-tool-btn" id="vtree-download-svg" title="Descargar gráfico vectorial SVG">⬇ SVG</button>
+            </div>
+          </div>
+
+          <div class="vtree-controls-bar">
+            <input type="search" id="vtree-search" class="vtree-search-input" placeholder="Localizar en la imagen del árbol (ej. Gabriel Ruiz, Papá Chon, Tepuza, Purificación, Isabela)..." aria-label="Buscar persona en el árbol visual" />
+            <div class="vtree-btn-group">
+              <button type="button" class="vtree-tool-btn" id="vtree-flip-btn" title="Invertir orientación entre árbol botánico (raíces abajo) y orden cronológico (1753 arriba)">⇅ Invertir Copa / Raíces</button>
+              <button type="button" class="vtree-tool-btn" id="vtree-zoom-out" title="Alejar">−</button>
+              <span class="mono-code" id="vtree-zoom-label">100%</span>
+              <button type="button" class="vtree-tool-btn" id="vtree-zoom-in" title="Acercar">+</button>
+              <button type="button" class="vtree-tool-btn" id="vtree-zoom-reset" title="Centrar y encuadrar toda la lámina">Encuadrar</button>
+            </div>
+          </div>
+
+          <div class="vtree-viewport" id="vtree-viewport" aria-label="Lienzo interactivo del árbol genealógico completo">
+            <div class="vtree-stage" id="vtree-stage"></div>
+            <div class="vtree-hint-pill">Arrastra para mover · Ctrl + rueda o botones (+/−) para zoom · Haz clic en cualquier nodo</div>
+          </div>
+
+          <div class="vtree-inspector" id="vtree-inspector" aria-live="polite"></div>
+        </div>
+
+        <h3 style="font-family:var(--font-display);font-size:1.55rem;margin:0 0 0.75rem;"> Tarjetas por Generación de la Línea Directa (G0 a G7)</h3>
+        <div class="tree-legend">
+          <span><strong>Clasificación probatoria:</strong></span>
+          <span><span class="badge badge-confirmed">Confirmado documental</span> Actas, Banamex, DOF, AHML, FamilySearch o sanchiz</span>
+          <span><span class="badge badge-family">Testimonio familiar</span> Memoria directa de Alfonso Hernández Jiménez y Clara Helena Jiménez Hernández</span>
+          <span><span class="badge badge-pending">Por confirmar</span> Requiere acta puente primaria</span>
+          <span><span class="badge badge-bio">📖 Biografía extensa</span> Semblanza integral documentada</span>
+        </div>
+
+        <div class="tree-generations" id="tree-container"></div>
+      </div>
+    </section>
+
+    <!-- Capítulo 2: Galería de Biografías Documentadas -->
+    <section class="chapter-section" id="biografias">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">Capítulo II · Semblanzas Históricas y Carácter</span>
+          <h2 class="section-title">Galería de Biografías Documentadas (15 Personajes Clave)</h2>
+          <p class="section-desc">
+            Reconstrucción biográfica de los antepasados y parientes con mayor respaldo en actas civiles y parroquiales, informes bancarios, catálogos municipales, hemerografía y memoria oral. Cada semblanza examina su entorno cotidiano y los rasgos de carácter que revelan sus decisiones documentadas.
+          </p>
+        </div>
+
+        <div class="bio-filter-bar" id="bio-filter-bar" role="tablist" aria-label="Filtrar biografías por rama"></div>
+        <div class="bio-layout">
+          <div class="bio-cards-list" id="biographies-list"></div>
+          <article class="bio-reader-panel" id="biography-reader" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capítulo 3: Nuevos Hallazgos Históricos y Archivísticos (2026) -->
+    <section class="chapter-section" id="hallazgos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">Capítulo III · Investigación Ampliada 2026</span>
+          <h2 class="section-title">Nuevos Descubrimientos Históricos y Documentales</h2>
+          <p class="section-desc">
+            Hallazgos inéditos incorporados al cruzar el archivo familiar con los catálogos íntegros del Archivo Histórico Municipal de León (AHML), crónicas municipales, monografías estatales de Jalisco, archivos numismáticos y registros de la Diócesis de Zamora y la SACM.
+          </p>
+        </div>
+
+        <div class="discoveries-grid" id="discoveries-container"></div>
+      </div>
+    </section>
+
+    <!-- Capítulo 4: Geografía y Mapa Interactivo -->
+    <section class="chapter-section" id="mapa">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">Capítulo IV · Territorio y Migraciones</span>
+          <h2 class="section-title">Geografía de los Antepasados: De Occidente al Bajío</h2>
+          <p class="section-desc">
+            Tres de las cuatro líneas de abuelos nacieron en el triángulo vecino de Los Altos de Jalisco (San Miguel el Alto, Arandas y Jesús María), entrelazándose con Guadalajara, Tecolotlán y el norte de Michoacán hasta coincidir en León. Selecciona cualquier localidad en el mapa para conocer su vínculo familiar.
+          </p>
+        </div>
+
+        <div class="map-explorer">
+          <div class="map-canvas-card" id="map-svg-wrap"></div>
+          <div class="map-detail-card" id="map-detail-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capítulo 5: Las Cinco Ramas -->
+    <section class="chapter-section" id="ramas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">Capítulo V · Estudio por Linaje</span>
+          <h2 class="section-title">Las Cinco Ramas y el Núcleo Central</h2>
+          <p class="section-desc">
+            Recorrido exhaustivo por cada línea familiar: semblanzas, fratrías completas en orden de nacimiento, expedientes financieros, patrimonio urbano y tablas auditadas.
+          </p>
+        </div>
+
+        <div class="branch-tabs" id="branch-tabs" role="tablist"></div>
+        <div class="branch-panel" id="branch-panel"></div>
+
+        <!-- Tabla de conciliación del censo -->
+        <div style="margin-top:2rem;">
+          <h3 style="font-family:var(--font-display);font-size:1.5rem;margin:0 0 0.5rem;">Conciliación Oficial del Censo Probatorio (Sin Dobles Conteos)</h3>
+          <p style="font-size:0.88rem;color:var(--ink-muted);margin:0 0 0.75rem;">
+            Aurelia Ruiz Galindo se contabiliza en la Rama 4; Alfonso Hernández Rizzo y Clara Helena Jiménez Hernández en el Núcleo Central. Adicionalmente se documentan por separado 10 parientes políticos Padró y 6 nuevas pistas archivísticas localizadas en 2026.
+          </p>
+          <div class="editorial-table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Rama / División</th>
+                  <th>Confirmado</th>
+                  <th>Testimonio familiar</th>
+                  <th>Por confirmar</th>
+                  <th>Total</th>
+                </tr>
+              </thead>
+              <tbody id="census-summary-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capítulo 6: Síntesis Histórico-Social y Cronología -->
+    <section class="chapter-section" id="historia">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">Capítulo VI · Contexto Nacional</span>
+          <h2 class="section-title">Cuatro Procesos de la Historia de México en un Mismo Linaje</h2>
+          <p class="section-desc">
+            Pocas genealogías reúnen de manera tan vívida los contrastes económicos, agrarios, artísticos y urbanos que transformaron a México entre el Porfiriato y el siglo XX.
+          </p>
+        </div>
+
+        <div class="worlds-grid">
+          <article class="world-card">
+            <img src="assets/hacienda.jpg" alt="Ilustración de hacienda porfiriana, canales de riego y fichas de hacienda" />
+            <div class="world-card-body">
+              <span class="badge badge-confirmed">Ramas 3 y 1 · El Campo en Espejo</span>
+              <h3>Hacendismo Porfiriano y Agrarismo Posrevolucionario</h3>
+              <p>
+                Mientras <strong>Don Pedro A. Jiménez</strong> modernizaba con crédito de la Caja de Préstamos (1908) y moneda propia (Modelo 4605) la Hacienda La Tepuza —y <strong>Rosalío Ruiz</strong> poseía las 2,747 ha de Ojo de Agua en Tecolotlán—, en León el bisabuelo paterno <strong>Juan Hernández Gascón</strong> abanderaba en los años veinte el reparto ejidal como «apóstol del agrarismo». Dos visiones opuestas del México rural fundidas hoy en una misma sangre.
+              </p>
+            </div>
+          </article>
+
+          <article class="world-card">
+            <img src="assets/musica.jpg" alt="Ilustración de piano de cola, partitura y micrófono antiguo de la XEW en un patio tapatío" />
+            <div class="world-card-body">
+              <span class="badge badge-confirmed">Rama 4 · Época de Oro Musical</span>
+              <h3>De Guadalajara a los Escenarios del Mundo</h3>
+              <p>
+                En el seno de los 18 hermanos Ruiz Galindo —donde <strong>Aurelia</strong> unió la sangre tapatía con los Jiménez—, su hermano <strong>José Gabriel Ruiz Galindo</strong> llevó la sensibilidad melódica de Jalisco a la Sinfónica Nacional con Carlos Chávez, a los micrófonos fundacionales de la XEW, a la poesía de Contemporáneos y al Top 5 de Billboard con Bing Crosby.
+              </p>
+            </div>
+          </article>
+
+          <article class="world-card">
+            <img src="assets/leon1921.jpg" alt="Ilustración de automóvil clásico de 1921 recorriendo una calle empedrada de León, Guanajuato" />
+            <div class="world-card-body">
+              <span class="badge badge-family">Rama 5 · Modernidad Leonesa</span>
+              <h3>Urbanización, Automovilismo y Resiliencia en León</h3>
+              <p>
+                Desde Arandas, <strong>«Papá Chon» Asención Hernández González</strong> fincó seis propiedades en El Coecillo, Barrio Arriba, Centro y Santiago hacia 1918 —junto a <strong>Gregorio Mena</strong> en calle Acosta 87—, obtuvo en 1921 la Licencia de conducir N.° 15 entre los primeros veinte automovilistas de León y vivió con la ciudad la reconstrucción tras la gran inundación de junio de 1926.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <h3 style="font-family:var(--font-display);font-size:1.75rem;margin:2.75rem 0 0.5rem;">Línea del Tiempo Familiar e Histórica (1753 – Siglo XXI)</h3>
+        <div class="timeline-list" id="timeline-container"></div>
+      </div>
+    </section>
+
+    <!-- Capítulo 7: Directorio y Buscador Integral del Censo -->
+    <section class="chapter-section" id="censo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">Capítulo VII · Padrón Nominal Enriquecido</span>
+          <h2 class="section-title">Buscador Integral de los 257+ Integrantes (Registros y Entorno)</h2>
+          <p class="section-desc">
+            Cada una de las 273 fichas (257 del censo base + 10 parientes políticos Padró + 6 pistas archivísticas 2026) incorpora ahora detalle de <strong>registros documentales</strong> y <strong>entorno histórico-social</strong>. Haz clic en cualquier tarjeta para abrir su expediente completo.
+          </p>
+        </div>
+
+        <div class="directory-toolbar">
+          <input type="search" id="search-query" class="search-input" placeholder="Buscar nombre, oficio, calle, hacienda, clave FS o rasgo (ej. Tepuza, Abastos, piano, Acosta 87)..." aria-label="Buscar integrante" />
+          <select id="filter-branch" class="filter-select" aria-label="Filtrar por rama">
+            <option value="all">Todas las ramas y divisiones</option>
+            <option value="nucleo">Núcleo Central (10)</option>
+            <option value="rama1">Rama 1: Hernández-Gascón (40)</option>
+            <option value="rama2">Rama 2: Rizo-Hernández (19)</option>
+            <option value="rama3">Rama 3: Jiménez-López / La Tepuza (94)</option>
+            <option value="rama4">Rama 4: Ruiz-Galindo / Galindo (69)</option>
+            <option value="rama5">Rama 5: Hernández-Mena (25)</option>
+            <option value="afinidad">Afinidad confirmada: Padró Castro (10)</option>
+            <option value="pistas2026">Nuevas pistas archivísticas 2026 (6)</option>
+          </select>
+          <select id="filter-status" class="filter-select" aria-label="Filtrar por verificación o biografía">
+            <option value="all">Todos los niveles probatorios</option>
+            <option value="has_bio">📖 Con biografía extensa documentada</option>
+            <option value="confirmed">Confirmado documental</option>
+            <option value="family">Testimonio familiar</option>
+            <option value="pending">Por confirmar</option>
+            <option value="new">Nuevo hallazgo 2026</option>
+          </select>
+          <div class="directory-count" id="directory-count"></div>
+        </div>
+
+        <div style="margin-bottom:1.15rem;font-size:0.84rem;color:var(--ink-secondary);">
+          <label style="display:inline-flex;align-items:center;gap:0.45rem;cursor:pointer;">
+            <input type="checkbox" id="toggle-supplementary" checked />
+            Incluir en el listado los 10 parientes políticos Padró y las 6 nuevas pistas documentales 2026 (desmarca para ver exactamente los 257 del censo base)
+          </label>
+        </div>
+
+        <div class="directory-grid" id="directory-grid"></div>
+      </div>
+    </section>
+
+    <!-- Capítulo 8: Auditoría de Homonimias y Hoja de Ruta Archivística -->
+    <section class="chapter-section" id="archivos" style="border-bottom:none;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">Capítulo VIII · Rigor Genealógico y Continuidad</span>
+          <h2 class="section-title">Guía de Archivos para la Familia y Homonimias Descartadas</h2>
+          <p class="section-desc">
+            Pasos concretos con claves exactas de expediente para quienes deseen continuar destrabando eslabones en León, Jalisco y Michoacán, junto al registro preventivo de más de 30 homónimos que no deben mezclarse con la familia.
+          </p>
+        </div>
+
+        <div class="two-col-editorial">
+          <div>
+            <h3 style="font-family:var(--font-display);font-size:1.55rem;margin:0 0 0.85rem;">Hoja de Ruta Documental (Con Claves Exactas)</h3>
+            <div id="roadmap-container"></div>
+          </div>
+          <div>
+            <h3 style="font-family:var(--font-display);font-size:1.55rem;margin:0 0 0.85rem;">Auditoría de Homonimias Descartadas (No Fusionar)</h3>
+            <div id="homonyms-container"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de Ficha Individual -->
+  <div class="modal-backdrop" id="person-modal" role="dialog" aria-modal="true" aria-label="Ficha detallada del familiar">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="person-modal-close">Cerrar ✕</button>
+      <div id="person-modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;">
+      <div>
+        <strong style="color:var(--ink-primary);font-family:var(--font-display);font-size:1.1rem;">Archivo Genealógico e Histórico Integral — Familia Hernández Jiménez</strong><br />
+        Compilación para uso cultural y memoria histórica familiar · León, Guanajuato · Jalisco · Michoacán.
+      </div>
+      <div>
+        Fuentes principales: FamilySearch (GQ12-MSF, LBRD-YWG, 9X38-5FL), AHML León, Banamex (1907), Caja de Préstamos (1908), DOF, Diócesis de Zamora, SACM, IIEG Jalisco y Seminario de Genealogía Mexicana (<em>sanchiz</em>).
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
